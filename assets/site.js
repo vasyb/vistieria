@@ -4,9 +4,7 @@
   const C = window.VISTIERIA || {};
   const pagina = document.body.dataset.pagina || '';
 
-  const CRUCE =
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">' +
-    '<path d="M12 2v20M7 6h10M5 11h14M8.5 17.5l7-2.5"/></svg>';
+  const CRUCE = '<img src="img/cruce.png" alt="" width="34" height="34">';
 
   // ---------- antet ----------
   const antet = document.getElementById('antet');

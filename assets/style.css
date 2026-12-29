@@ -44,7 +44,7 @@ h3 { font-size: 1.15rem; margin: 1.4em 0 0.4em; }
 }
 .antet .container { display: flex; align-items: center; gap: 24px; min-height: 64px; }
 .sigla { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--visiniu-inchis); }
-.sigla svg { width: 30px; height: 30px; }
+.sigla svg, .sigla img { width: 34px; height: 34px; }
 .sigla span { font-family: var(--serif); font-weight: 700; font-size: 1.3rem; letter-spacing: 0.08em; }
 .meniu { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
 .meniu a {
