@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Descărcare — Vistieria</title>
+  <meta name="description" content="Descărcați Vistieria pentru Windows și Android și Vistieria Casier pentru telefonul casierului de teren.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-pagina="descarcare">
+<header id="antet"></header>
+
+<main>
+  <section style="padding-bottom:30px">
+    <div class="container">
+      <div class="intro">
+        <span class="eticheta">Versiunea <span data-versiune></span> · <span data-data-versiune></span></span>
+        <h1>Descărcare</h1>
+        <p>Alegeți programul pentru dispozitivul dumneavoastră. Pașii de instalare sunt în
+          <a href="manual.html#instalare">manual</a>.</p>
+      </div>
+
+      <div class="descarcari">
+        <div class="desc">
+          <div class="platforma">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+            <div><h3>Vistieria pentru Windows</h3><span class="mic">Windows 10 și 11 · calculator sau laptop</span></div>
+          </div>
+          <p>Programul complet, pentru calculatorul parohiei.</p>
+          <a class="btn btn-plin" data-descarca="windows" href="#">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+            Descarcă pentru Windows
+          </a>
+          <p class="mic">La prima pornire Windows poate afișa „Windows a protejat computerul”: apăsați
+            <b>Mai multe informații → Rulează oricum</b>.</p>
+        </div>
+
+        <div class="desc">
+          <div class="platforma">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
+            <div><h3>Vistieria pentru Android</h3><span class="mic">telefon sau tabletă</span></div>
+          </div>
+          <p>Același program, pe telefon: încasări, pangar, contribuții, mitricale, imprimantă termică Bluetooth.</p>
+          <a class="btn btn-plin" data-descarca="android" href="#">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+            Descarcă pentru Android
+          </a>
+          <a class="secundar" data-descarca="androidVechi" href="#">Varianta pentru telefoane vechi (dacă prima nu se instalează)</a>
+        </div>
+
+        <div class="desc">
+          <div class="platforma">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M6 21v-2a6 6 0 0112 0v2M17 11l2 2 3-3"/></svg></span>
+            <div><h3>Vistieria Casier</h3><span class="mic">Android · pentru casierul de teren</span></div>
+          </div>
+          <p>Program separat pentru casierul care încasează contribuțiile la credincioși. Se sincronizează cu Vistieria
+            parohiei. Vedeți <a href="manual.html#casier">capitolul din manual</a>.</p>
+          <a class="btn btn-contur" data-descarca="casier" href="#">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+            Descarcă Vistieria Casier
+          </a>
+          <a class="secundar" data-descarca="casierVechi" href="#">Varianta pentru telefoane vechi</a>
+        </div>
+      </div>
+
+      <p class="mic" style="margin-top:22px">Versiunile mai vechi se găsesc <a data-toate-versiunile href="#">aici</a>.
+        Licența se cere la <span data-contact></span>.</p>
+    </div>
+  </section>
+
+  <section class="alb">
+    <div class="container doua" style="align-items:start">
+      <div>
+        <h2>Ce s-a schimbat</h2>
+        <div id="noutati"></div>
+      </div>
+      <div>
+        <h2>Înainte de a începe</h2>
+        <ul class="lista-bife">
+          <li>Actualizarea se instalează peste versiunea veche; datele rămân.</li>
+          <li>Pe Android, <b>nu dezinstalați</b> aplicația înainte de actualizare: dezinstalarea șterge datele de pe telefon.</li>
+          <li>Faceți o copie de siguranță înainte de fiecare actualizare (Setări → Securitate și backup).</li>
+          <li>Pe toate dispozitivele parohiei folosiți aceeași versiune, ca sincronizarea să meargă fără probleme.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="subsol"></footer>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manual de utilizare — Vistieria</title>
+  <meta name="description" content="Manualul de utilizare al programului Vistieria: instalare, prima pornire, casă și bancă, facturi, pangar, contribuții, sincronizare, tipărire.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-pagina="manual">
+<header id="antet"></header>
+
+<main class="container manual">
+  <aside class="cuprins" aria-label="Cuprins">
+    <input id="cauta" class="cauta" type="search" placeholder="Caută în manual…" aria-label="Caută în manual">
+    <h4>Cuprins</h4>
+    <ol>
+      <li><a href="#instalare">Instalarea</a></li>
+      <li><a href="#prima-pornire">Prima pornire</a></li>
+      <li><a href="#ecran">Cum arată programul</a></li>
+      <li><a href="#casa-banca">Casă și bancă</a></li>
+      <li><a href="#facturi">Facturi și e-Factura</a></li>
+      <li><a href="#parteneri">Credincioși și contribuții</a></li>
+      <li><a href="#casier">Casierii de teren</a></li>
+      <li><a href="#pangar">Pangar</a></li>
+      <li><a href="#lumanari">Lumânările</a></li>
+      <li><a href="#colportaj">Colportaj</a></li>
+      <li><a href="#mitricale">Mitricale, secretariat, arhivă</a></li>
+      <li><a href="#inventar">Inventar, cimitir, bibliotecă</a></li>
+      <li><a href="#personal">State de plată</a></li>
+      <li><a href="#rapoarte">Rapoarte și închideri</a></li>
+      <li><a href="#sincronizare">Sincronizarea</a></li>
+      <li><a href="#tiparire">Tipărirea</a></li>
+      <li><a href="#siguranta">Siguranța datelor</a></li>
+      <li><a href="#intrebari">Întrebări frecvente</a></li>
+    </ol>
+  </aside>
+
+  <div>
+    <p id="nimic" class="nota ascuns">Nu am găsit nimic în manual pentru căutarea aceasta.</p>
+
+    <!-- ===================================================== 1 -->
+    <article class="capitol" id="instalare">
+      <h2>Instalarea</h2>
+      <p>Vistieria merge pe calculatoare cu <b>Windows 10 sau 11</b> și pe telefoane și tablete cu <b>Android</b>.
+        Programele se descarcă de pe <a href="descarcare.html">pagina de descărcare</a>.</p>
+
+      <h3>Pe calculator (Windows)</h3>
+      <ol class="pasi">
+        <li>Descărcați <b>Vistieria_Setup.exe</b> și deschideți-l.</li>
+        <li>Dacă apare fereastra albastră <b>„Windows a protejat computerul”</b>, apăsați <span class="cale">Mai multe informații</span>
+          și apoi <span class="cale">Rulează oricum</span>. Mesajul apare pentru că programul nu are o semnătură digitală
+          cumpărată; nu înseamnă că ar fi periculos.</li>
+        <li>Urmați pașii programului de instalare. La final bifați „Pornește Vistieria”.</li>
+      </ol>
+      <figure class="captura"><img src="img/windows-protejat.png" alt="Fereastra „Windows a protejat computerul”"></figure>
+
+      <h3>Pe telefon (Android)</h3>
+      <ol class="pasi">
+        <li>Descărcați <b>Vistieria.apk</b> pe telefon și deschideți-l din notificare sau din aplicația <b>Fișiere</b> → Descărcări.</li>
+        <li>Telefonul cere permisiunea de a instala aplicații din această sursă: apăsați <span class="cale">Setări</span>,
+          porniți <span class="cale">Permite din această sursă</span> și reveniți.</li>
+        <li>Apăsați <span class="cale">Instalează</span>. Dacă apare un avertisment Play Protect, alegeți
+          <span class="cale">Instalează oricum</span>.</li>
+      </ol>
+      <div class="nota">Dacă telefonul spune că aplicația nu poate fi instalată, folosiți varianta pentru
+        <b>telefoane vechi</b> de pe pagina de descărcare.</div>
+
+      <h3>Actualizarea</h3>
+      <p>O versiune nouă se instalează peste cea veche, la fel ca prima dată. Datele rămân neatinse. Pe Android,
+        instalați APK-ul nou peste aplicația existentă; <b>nu o dezinstalați</b> înainte, altfel se șterg datele de pe telefon.</p>
+    </article>
+
+    <!-- ===================================================== 2 -->
+    <article class="capitol" id="prima-pornire">
+      <h2>Prima pornire</h2>
+      <ol class="pasi">
+        <li><b>Datele unității.</b> În <span class="cale">Setări → Date parohie</span> completați denumirea, CIF-ul,
+          adresa, protopopiatul și episcopia, parohul și casierul. Ele apar pe chitanțe, facturi și rapoarte.</li>
+        <li><b>Antetul, sigla, ștampila și semnăturile.</b> În <span class="cale">Setări → Antet, siglă, ștampilă</span>
+          încărcați imaginile (fotografie sau fișier). Ștampila și semnăturile se pot pune pe chitanțe și facturi.</li>
+        <li><b>Licența.</b> În <span class="cale">Setări → Licență</span> introduceți cheia primită. Până atunci programul
+          funcționează în perioada de probă.</li>
+        <li><b>Conturile.</b> În <span class="cale">Casă și bancă → Conturi</span> verificați casa și contul de bancă și
+          treceți soldurile de la început.</li>
+        <li><b>Utilizatorii (opțional).</b> În <span class="cale">Setări → Utilizatori</span> puteți pune nume și parolă
+          pentru fiecare persoană, cu rol de administrator sau utilizator.</li>
+        <li><b>Modulele opționale.</b> În <span class="cale">Setări → Date parohie → Module opționale</span> porniți
+          ce vă trebuie: Colportaj, State de plată sau <b>Evidența simplă</b> (doar intrări și ieșiri, fără tipuri de
+          venituri și cheltuieli).</li>
+      </ol>
+      <div class="nota">Pe un calculator se pot ține <b>mai multe parohii</b>, fiecare cu datele ei:
+        <span class="cale">Setări → Parohii pe acest calculator</span>.</div>
+    </article>
+
+    <!-- ===================================================== 3 -->
+    <article class="capitol" id="ecran">
+      <h2>Cum arată programul</h2>
+      <p>În stânga este meniul cu modulele (pe telefon, în partea de jos sau în meniul ☰). Fiecare modul are mai multe pagini,
+        alese din bara de sus. Meniul din stânga se poate restrânge, ca să rămână mai mult loc.</p>
+      <p>Pagina <b>Acasă</b> arată soldul casei și al băncii, încasările și plățile lunii, vânzările din pangar,
+        facturile neachitate (câte sunt și cât mai e de plătit) și ultimele operațiuni. Apăsând pe un card ajungeți
+        direct la pagina lui.</p>
+      <figure class="captura"><img src="img/acasa-detaliu.png" alt="Pagina Acasă cu cardurile"></figure>
+      <ul>
+        <li>În liste, butonul <b>⋮</b> sau o apăsare lungă pe un rând deschide meniul rândului: tipărire, anulare, ștergere.</li>
+        <li>Perioada (luna, anul sau de la – până la) se alege deasupra listelor.</li>
+        <li>Pe telefon, textul se poate face mai mic sau mai mare din <span class="cale">Setări → Date parohie → Aspect</span>.</li>
+      </ul>
+    </article>
+
+    <!-- ===================================================== 4 -->
+    <article class="capitol" id="casa-banca">
+      <h2>Casă și bancă</h2>
+      <h3>Încasări și plăți</h3>
+      <p>În <span class="cale">Casă și bancă → Încasări și plăți</span> alegeți luna și <b>ziua de lucru</b> (poate fi și
+        o zi din urmă). Soldul casei la acea zi se vede tot timpul.</p>
+      <ol class="pasi">
+        <li>Apăsați <span class="cale">Încasare</span> sau <span class="cale">Plată</span>.</li>
+        <li>Alegeți contul (casă sau bancă), documentul (chitanță, dispoziție de plată, ordin de plată…), partenerul sau persoana.</li>
+        <li>Pe rânduri treceți tipul de venit sau de cheltuială și suma. Pentru o factură, alegeți factura: suma și partenerul se completează singure.</li>
+        <li><span class="cale">Salvează</span> sau <span class="cale">Salvează + încă una</span>, ca să introduceți mai multe la rând.</li>
+      </ol>
+      <h3>Anularea și ștergerea</h3>
+      <p>Din meniul rândului: <b>Anulează</b> păstrează documentul în registru, cu numărul lui, dar fără sumă (potrivit
+        pentru o chitanță tipărită greșit). <b>Șterge</b> îl scoate de tot. Amândouă se trec în
+        <span class="cale">Rapoarte → Jurnal ștergeri și anulări</span>.</p>
+      <h3>Extrasele de cont</h3>
+      <p>Extrasele BCR (PDF sau CSV) se importă din pagina de încasări și plăți. Fișierul se citește în program,
+        <b>fără internet</b>; operațiunile găsite se verifică și se salvează.</p>
+      <h3>Registrul de casă / bancă</h3>
+      <p><span class="cale">Casă și bancă → Registru de casă / bancă</span>: pe zile, cu soldul inițial, încasările,
+        plățile și soldul final, gata de tipărit.</p>
+    </article>
+
+    <!-- ===================================================== 5 -->
+    <article class="capitol" id="facturi">
+      <h2>Facturi și e-Factura</h2>
+      <p>În <span class="cale">Facturi → Facturi primite</span> și <span class="cale">Facturi emise</span> se țin facturile,
+        cu liniile lor. Fiecare factură arată cât s-a plătit și cât a rămas; din factură se ajunge la plăți și invers.</p>
+      <h3>Descărcarea din SPV (ANAF)</h3>
+      <ol class="pasi">
+        <li>În <span class="cale">Facturi → e-Factura (SPV)</span> faceți legătura cu SPV-ul parohiei (o singură dată, cu certificatul digital).</li>
+        <li>Apăsați descărcarea mesajelor: facturile primite apar în listă și se importă cu furnizorul cu tot.</li>
+        <li>O factură care exista deja în program (introdusă de mână) primește doar fișierul din SPV, nu se dublează.</li>
+      </ol>
+      <div class="nota">Dacă aceeași factură a fost descărcată pe două dispozitive înainte de sincronizare, programul
+        le unește singur la următoarea sincronizare.</div>
+      <h3>Plata facturilor</h3>
+      <p>La o plată sau încasare alegeți una sau mai multe facturi ale aceluiași partener; suma se împarte pe ele.
+        Facturile de lumânări se împart automat pe episcopie, CMNB și venitul parohiei (vezi <a href="#lumanari">Lumânările</a>).</p>
+    </article>
+
+    <!-- ===================================================== 6 -->
+    <article class="capitol" id="parteneri">
+      <h2>Credincioși și contribuții</h2>
+      <p>În <span class="cale">Parteneri</span> sunt credincioșii, furnizorii și clienții. Pentru credincioși se pot ține
+        adresa și datele de contact.</p>
+      <h3>Contribuțiile</h3>
+      <p><span class="cale">Parteneri → Contribuții</span> arată, pe ani, cât are de dat fiecare credincios, cât a plătit și
+        restanțele. Butonul <span class="cale">Încasează</span> face chitanța cu suma rămasă, pe anul ales.</p>
+      <h3>Fișa partenerului</h3>
+      <p><span class="cale">Rapoarte → Fișă partener</span>. Varianta <b>„Facturi și plățile lor”</b> face balanța doar între
+        facturi și plățile sau încasările făcute pe ele; plățile fără factură se arată separat, ca să nu strice fișa.
+        Varianta <b>„Toate plățile / încasările”</b> le cuprinde pe toate.</p>
+    </article>
+
+    <!-- ===================================================== 7 -->
+    <article class="capitol" id="casier">
+      <h2>Casierii de teren (Vistieria Casier)</h2>
+      <p><b>Vistieria Casier</b> este un program separat pentru telefonul casierului care încasează contribuțiile la
+        credincioși. Are doar credincioșii, contribuțiile și chitanțele lui. Datele lui sunt separate de Vistieria, chiar
+        dacă e pe același telefon.</p>
+      <h3>La parohie</h3>
+      <ol class="pasi">
+        <li><span class="cale">Parteneri → Casieri de teren → Casier nou</span>: numele, seria chitanțelor lui (ex. CT1) și
+          dacă poate încasa și în casa parohiei. Se creează automat contul lui, „Casa casier teren — Nume”.</li>
+        <li>În listă vedeți cât are fiecare casier de predat. Din meniul rândului: <b>Primește banii (predare)</b> mută suma în
+          casa parohiei și tipărește raportul de predare; <b>Încasările casierului</b> arată chitanțele lui.</li>
+      </ol>
+      <h3>Pe telefonul casierului</h3>
+      <ol class="pasi">
+        <li>Instalați <b>Vistieria_Casier.apk</b> și deschideți-l.</li>
+        <li><span class="cale">Sincronizare → Prin Wi-Fi</span>: PIN-ul parohiei și sincronizarea cu Vistieria parohiei.</li>
+        <li><span class="cale">Setări → Casier teren</span>: alegeți casierul.</li>
+        <li>La credincios: <span class="cale">Contribuții → Încasează</span>; chitanța se poate tipări pe imprimanta termică.</li>
+        <li>Seara: sincronizare, apoi <span class="cale">Încasările mele → Raport de predare</span>.</li>
+      </ol>
+      <div class="nota">Pe teren, fără Wi-Fi: porniți <b>Hotspot personal</b> pe telefonul parohiei și, tot pe el, primirea
+        sincronizărilor; conectați telefonul casierului la hotspot și scrieți adresa IP afișată pe telefonul parohiei.</div>
+      <p class="mic">Pe telefonul casierului nu ajung niciodată casa, banca, facturile, salariile sau CNP-urile.
+        De la casier, parohia primește doar chitanțele din seria lui și credincioșii adăugați sau corectați.</p>
+    </article>
+
+    <!-- ===================================================== 8 -->
+    <article class="capitol" id="pangar">
+      <h2>Pangar</h2>
+      <ul>
+        <li><span class="cale">Pangar → Articole</span>: lumânări, icoane, cărți… cu prețul de vânzare, unitatea de măsură
+          și tipul de venit. Pentru pomelnice sau servicii se oprește gestiunea de stoc.</li>
+        <li><span class="cale">Intrări (NIR)</span>: marfa primită, de obicei pe baza facturii furnizorului.</li>
+        <li><span class="cale">Ieșiri</span>: bonuri de consum, procese-verbale, vânzările făcute.</li>
+        <li><span class="cale">Stoc</span>: stocul la zi, inventarierea și fișa de magazie a fiecărui articol.</li>
+        <li><span class="cale">Vânzare (POS) → Magazin pangar</span>: vânzarea rapidă, cu bon pe imprimanta termică.</li>
+        <li><span class="cale">Registrul pangarului</span>: toate documentele în ordinea datei, cu cantitățile (kg, buc),
+          valorile și stocul după fiecare document. Se poate socoti la prețul de vânzare sau la cel de achiziție și se tipărește.</li>
+      </ul>
+    </article>
+
+    <!-- ===================================================== 9 -->
+    <article class="capitol" id="lumanari">
+      <h2>Lumânările</h2>
+      <p>În <span class="cale">Setări → Lumânări — repartizare</span> se trece formula: prețul pe kilogram și cât merge la
+        episcopie, la CMNB și la venitul parohiei. Cu formula pornită:</p>
+      <ul>
+        <li>la plata facturii de lumânări, suma se împarte automat pe conturile din formulă;</li>
+        <li>la vânzare (chitanță sau pangar), încasarea se împarte la fel.</li>
+      </ul>
+      <p>Din aceeași pagină se poate verifica repartizarea și reface pentru o perioadă, dacă formula s-a schimbat.</p>
+    </article>
+
+    <!-- ===================================================== 10 -->
+    <article class="capitol" id="colportaj">
+      <h2>Colportaj</h2>
+      <p>Se pornește din <span class="cale">Setări → Date parohie → Module opționale</span>. Are inventarul produselor de
+        colportaj și al lumânărilor, pomelnicele, discul și cutia milei, sumele primite și „de chitanțat”.</p>
+      <ul>
+        <li>Chitanța se poate face din colportaj (<b>Fă chitanța în Casă</b>) sau direct din Casă; în ambele cazuri
+          colportajul o găsește după tipul de venit și cuvântul ales în setările lui și o scade din „de chitanțat”.</li>
+        <li>La inventar se închide perioada: restul se reportă sau se pornește de la zero.</li>
+        <li>O chitanță făcută după închiderea perioadei, chiar cu o dată mai veche, intră în perioada curentă.</li>
+      </ul>
+    </article>
+
+    <!-- ===================================================== 11 -->
+    <article class="capitol" id="mitricale">
+      <h2>Mitricale, secretariat, arhivă</h2>
+      <ul>
+        <li><span class="cale">Mitricale</span>: botezuri, cununii, înmormântări. Datele din certificat se pot citi dintr-o
+          fotografie (pe telefon sau pe calculator), apoi se verifică și se salvează.</li>
+        <li><span class="cale">Secretariat → Registru intrări-ieșiri</span>: documentele intrate și ieșite, cu număr pe an,
+          cu fotografie sau PDF atașat, păstrate într-un folder ales.</li>
+        <li><span class="cale">Arhivă → Arhiva electronică</span>: documentele tipărite din program se pot păstra automat.</li>
+      </ul>
+    </article>
+
+    <!-- ===================================================== 12 -->
+    <article class="capitol" id="inventar">
+      <h2>Inventar, cimitir, bibliotecă</h2>
+      <ul>
+        <li><span class="cale">Inventar</span>: obiectele de inventar și mijloacele fixe, cu numărul de inventar, gestionarul
+          și ieșirea din gestiune.</li>
+        <li><span class="cale">Cimitir</span>: locurile de veci, concesionarii și încasările.</li>
+        <li><span class="cale">Bibliotecă</span>: cărțile parohiei; coperta și codul ISBN se pot citi din fotografie.</li>
+      </ul>
+    </article>
+
+    <!-- ===================================================== 13 -->
+    <article class="capitol" id="personal">
+      <h2>State de plată</h2>
+      <p>Se pornește din <span class="cale">Setări → Date parohie → Module opționale</span>; apare modulul <b>Personal</b>.</p>
+      <ol class="pasi">
+        <li><span class="cale">Personal → Angajați</span>: numele, funcția, salariul brut, deducerea și scutirea de impozit.</li>
+        <li><span class="cale">Personal → State de plată → Stat nou</span>: alegeți luna (oricare, și din anii trecuți).</li>
+        <li>Pe fiecare angajat se pot schimba brutul, sporurile, deducerea și alte rețineri; netul se calculează pe loc.</li>
+        <li><span class="cale">Procente rețineri</span>: CAS, CASS, impozit și altele, puse de mână. Fiecare stat își
+          păstrează procentele lui.</li>
+        <li><span class="cale">Dispoziție de plată prin casierie</span> face plata salariilor din casă, iar statul arată prin ce document a fost plătit.</li>
+      </ol>
+    </article>
+
+    <!-- ===================================================== 14 -->
+    <article class="capitol" id="rapoarte">
+      <h2>Rapoarte și închideri</h2>
+      <ul>
+        <li><b>Registru-jurnal de încasări și plăți</b>, pe A4 sau A3 (la evidența simplă: Registru de încasări și plăți).</li>
+        <li><b>Raport încasări</b> și <b>Raport plăți</b>, pe tipuri de venituri și cheltuieli.</li>
+        <li><b>Execuția bugetară</b> și <b>Grafice și comparații</b> pe luni și ani.</li>
+        <li><b>Închideri lunare și anuale</b>: o lună închisă nu mai poate fi modificată din greșeală.</li>
+        <li><b>Raportul către protopopiat</b> (Centralizări).</li>
+      </ul>
+      <p>Orice raport se deschide întâi în previzualizare, de unde se tipărește sau se salvează ca PDF.</p>
+    </article>
+
+    <!-- ===================================================== 15 -->
+    <article class="capitol" id="sincronizare">
+      <h2>Sincronizarea</h2>
+      <p>Calculatorul și telefoanele parohiei își trimit unul altuia modificările. Nu e nevoie de internet, ci doar de aceeași
+        rețea Wi-Fi (sau de hotspotul unui telefon).</p>
+      <ol class="pasi">
+        <li>Pe toate dispozitivele, în <span class="cale">Sincronizare → Prin Wi-Fi</span>, treceți <b>același PIN</b>.</li>
+        <li>Pe unul dintre ele (de obicei calculatorul) porniți primirea sincronizărilor.</li>
+        <li>Pe celelalte apăsați sincronizarea: dispozitivul e găsit în rețea sau se scrie adresa IP afișată.</li>
+      </ol>
+      <ul>
+        <li><b>Prin fișier</b>: când nu sunt în aceeași rețea, se face un fișier de sincronizare și se trimite (stick, e-mail…).</li>
+        <li><b>Conflicte</b>: dacă același document a fost schimbat pe două dispozitive, aici se alege varianta bună.</li>
+        <li><b>Resincronizare completă</b>: retrimite toate datele, de exemplu pe un telefon nou.</li>
+      </ul>
+      <div class="nota">Datele trimise sunt criptate cu PIN-ul. Fără PIN, un alt dispozitiv din rețea nu le poate citi.</div>
+    </article>
+
+    <!-- ===================================================== 16 -->
+    <article class="capitol" id="tiparire">
+      <h2>Tipărirea</h2>
+      <p>La fiecare chitanță se poate alege: <b>A4</b> (imprimantă de birou), <b>rolă de 80 sau 110 mm</b> (prin driverul
+        imprimantei) sau <b>imprimantă termică Bluetooth</b> (de pe telefon).</p>
+      <h3>Imprimanta termică</h3>
+      <ol class="pasi">
+        <li>Împerecheați imprimanta în setările Bluetooth ale telefonului.</li>
+        <li>În <span class="cale">Setări → Serii și imprimante</span> alegeți lățimea rolei (58 / 80 mm), imprimanta și câte exemplare.</li>
+        <li><span class="cale">Pagină de test</span> verifică legătura.</li>
+      </ol>
+      <h3>Formularul chitanței termice</h3>
+      <p>În <span class="cale">Setări → Serii și imprimante → Formularul chitanței termice</span> reglați chitanța cu
+        previzualizare: mesajul de sub antet și cel din subsol, ce apare (CIF, adresă, suma în litere, casierul), unde stau
+        ștampila și semnăturile (5 așezări sau mutate cu degetul; cu două degete se măresc). <b>Tipărește o probă</b>
+        înainte de salvare. Formularul se sincronizează pe toate dispozitivele.</p>
+      <figure class="captura" style="max-width:420px"><img src="img/formular-termic.png" alt="Editorul formularului chitanței termice"></figure>
+    </article>
+
+    <!-- ===================================================== 17 -->
+    <article class="capitol" id="siguranta">
+      <h2>Siguranța datelor</h2>
+      <ul>
+        <li><span class="cale">Setări → Securitate și backup</span>: copia de siguranță se face într-un fișier criptat cu
+          parolă. Păstrați-o pe un stick sau în alt loc decât calculatorul.</li>
+        <li>Restaurarea se face din aceeași pagină, cu parola copiei.</li>
+        <li>Utilizatorii cu parolă și PIN-ul de deschidere opresc pe oricine altcineva să intre în program.</li>
+        <li>Lunile închise nu mai pot fi modificate, iar ștergerile și anulările rămân în jurnal.</li>
+      </ul>
+      <div class="nota atentie"><b>Faceți copie de siguranță cel puțin o dată pe lună</b> și înainte de orice schimbare de
+        calculator. Sincronizarea cu telefonul nu ține loc de copie.</div>
+    </article>
+
+    <!-- ===================================================== 18 -->
+    <article class="capitol" id="intrebari">
+      <h2>Întrebări frecvente</h2>
+      <h3>Programul are nevoie de internet?</h3>
+      <p>Nu. Internetul trebuie doar pentru e-Factura (SPV). Restul merge fără internet.</p>
+      <h3>Pot folosi programul pe calculator și pe telefon în același timp?</h3>
+      <p>Da. Fiecare dispozitiv lucrează singur, iar sincronizarea le aduce la zi unul pe altul.</p>
+      <h3>Chitanțele de pe telefon și de pe calculator au aceeași serie?</h3>
+      <p>Fiecare dispozitiv are seria lui de chitanțe (se vede în Setări → Serii și imprimante), ca numerele să nu se suprapună.</p>
+      <h3>Am schimbat calculatorul. Ce fac?</h3>
+      <p>Instalați programul pe calculatorul nou și restaurați ultima copie de siguranță sau sincronizați-l cu telefonul
+        (Resincronizare completă).</p>
+      <h3>Textul e prea mare pe telefon și nu încap câmpurile.</h3>
+      <p>Alegeți „Mic” la mărimea textului: Setări → Date parohie → Aspect (în Vistieria Casier: Setări → Casier teren).</p>
+      <h3>Unde cer licența sau ajutor?</h3>
+      <p>La <span data-contact></span>.</p>
+    </article>
+  </div>
+</main>
+
+<footer id="subsol"></footer>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
